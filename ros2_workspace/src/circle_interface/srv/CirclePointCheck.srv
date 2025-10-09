@@ -1,0 +1,8 @@
+int64 center_x
+int64 center_y
+int64 radius
+int64 point_x
+int64 point_y
+
+---
+bool is_inside

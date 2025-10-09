@@ -1,0 +1,43 @@
+addition_service:
+  ros__parameters:
+    service_name: "add_two_ints"
+    delay_seconds: 1.5
+
+addition_client:
+  ros__parameters:
+    service_name: "add_two_ints"
+    num_a: 25
+    num_b: 17
+    show_iterations: true
+
+circle_service:
+  ros__parameters:
+    service_name: "check_point_in_circle"
+
+circle_client:
+  ros__parameters:
+    service_name: "check_point_in_circle"
+    center_x: 5
+    center_y: 5
+    radius: 8
+    point_x: 3
+    point_y: 4
+
+publisher:
+  ros__parameters:
+    topic_name: "custom_topic"
+    message_prefix: "Workshop Demo"
+    publish_rate: 0.5
+
+subscriber:
+  ros__parameters:
+    topic_name: "custom_topic"
+    log_received: true
+
+turtle_controller:
+  ros__parameters:
+    topic_name: "/turtle1/cmd_vel"
+    linear_speed: 1.5
+    angular_speed: 0.8
+    publish_rate: 5.0
+    movement_pattern: "square"
